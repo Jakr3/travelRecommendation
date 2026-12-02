@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TravelBloom - Contacto</title>
+  <link rel="stylesheet" href="travel_recommendation.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Travel<span>Bloom</span></div>
+    <ul class="links">
+      <li><a href="travel_recommendation.html" class="">Home</a></li>
+      <li><a href="about.html" class="">About Us</a></li>
+      <li><a href="contact.html" class="active">Contact Us</a></li>
+    </ul>
+    
+  </nav>
+
+  <main class="page">
+    <h1>Contáctanos</h1>
+    <p>¿Tienes dudas o sugerencias? Escríbenos.</p>
+    <form id="contactForm" class="form">
+      <label for="name">Nombre</label>
+      <input type="text" id="name" required>
+      <label for="email">Correo electrónico</label>
+      <input type="email" id="email" required>
+      <label for="message">Mensaje</label>
+      <textarea id="message" rows="5" required></textarea>
+      <button type="submit">Enviar</button>
+      <p id="formMsg" class="ok"></p>
+    </form>
+  </main>
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('formMsg').textContent = '¡Gracias! Hemos recibido tu mensaje.';
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
